@@ -1,0 +1,8 @@
+{
+  "name": "Agri-Soundscape Dashboard",
+  "description": "A high-tech agricultural monitoring application for managing bio-acoustic pest defense systems and environmental metrics with real-time spectrum analysis and AI insights.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
